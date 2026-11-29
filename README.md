@@ -17,7 +17,7 @@
 
 | 多代族谱树 | AI 八字命盘分析 |
 |:---:|:---:|
-| ![多代族谱树：展示父子、夫妻、世代与人物生卒信息](images/screenshot-family-tree.jpg) | ![AI 八字命盘分析：四柱基础、五行强度与当前大运](images/screenshot-bazi.jpg) |
+| ![多代族谱树：展示父子、夫妻、世代与人物生卒信息](images/screenshot-bazi.jpg) | ![AI 八字命盘分析：四柱基础、五行强度与当前大运](images/screenshot-family-tree.jpg) |
 | **可视化家族树** | **AI 八字命理测算** |
 
 | 成员档案与生平资料 | 成员详情、亲属关系与人生履历 |
