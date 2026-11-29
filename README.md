@@ -1,194 +1,251 @@
-# 📜 族谱管理软件 — AI 智能家谱/族谱管理工具
+# 族谱管理软件：AI 智能家谱、族谱设计与家族档案管理
 
-🌐 **官方网站**: [https://familytree.design/zh/](https://familytree.design/zh/)
+**Family Tree Design（家谱族谱设计）是一款面向个人、家庭与家族的桌面家谱管理软件。** 它把成员档案、亲属关系、世系表、家族故事、迁徙地图、纪念日和 AI 分析放在一起，帮助您整理家族资料、记录人物生平、保存老照片，并把家族历史代代传承下去。
 
-> **传承家族记忆 · 连接血脉亲情**  
-> 融合 AI 技术的现代家谱/族谱管理桌面软件
+无论您是第一次修谱，还是希望把多年收集的资料重新整理成册，都可以从添加成员开始，逐步建立自己的家族档案。
 
-[![GitHub release](https://img.shields.io/github/v/release/gongjurenzhangwei/family-tree-ai-app?style=flat&label=最新版本)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases)
-[![Windows](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases)
-[![macOS](https://img.shields.io/badge/platform-macOS-000?logo=apple)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases)
-[![Linux](https://img.shields.io/badge/platform-Linux-FCC624?logo=linux&logoColor=black)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases)
+🌐 **官方网站**：[familytree.design](https://familytree.design/zh/)  
+⬇️ **立即下载**：[查看最新版本](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)  
+🐛 **问题反馈**：[提交 Issue](https://github.com/gongjurenzhangwei/family-tree-ai-app/issues)
 
-## 🖼️ 软件截图
+[![最新版本](https://img.shields.io/github/v/release/gongjurenzhangwei/family-tree-ai-app?style=flat&label=最新版本)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-000000?logo=apple)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)
+[![Linux](https://img.shields.io/badge/Linux-x86__64-FCC624?logo=linux&logoColor=black)](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)
 
-![家族世系图谱](images/screenshot-family-tree.jpg) | ![AI 八字测算](images/screenshot-bazi.jpg)
-:---: | :---:
-**可视化家族树** | **AI 八字命理测算**
+## 产品截图
 
-![遗传病风险分析](images/screenshot-genetic.jpg) | ![AI 智能起名](images/screenshot-naming.jpg)
-:---: | :---:
-**AI 遗传病风险分析** | **AI 智能起名**
+| 多代族谱树 | AI 八字命盘分析 |
+|:---:|:---:|
+| ![多代族谱树：展示父子、夫妻、世代与人物生卒信息](images/screenshot-family-tree.jpg) | ![AI 八字命盘分析：四柱基础、五行强度与当前大运](images/screenshot-bazi.jpg) |
+| **可视化家族树** | **AI 八字命理测算** |
+
+| 成员档案与生平资料 | 成员详情、亲属关系与人生履历 |
+|:---:|:---:|
+| ![成员档案：展示成员姓名、辈分、生卒、籍贯、婚姻与简介](images/screenshot-genetic.jpg) | ![成员详情：展示配偶、后代、人生履历与多媒体记录](images/screenshot-naming.jpg) |
+| **成员档案管理** | **人物生平与亲属关系** |
+
+## 下载与安装
+
+### 最新版本：v3.1.29
+
+| 操作系统 | 处理器 / 架构 | 安装包 |
+|:---|:---|:---|
+| Windows 10 / Windows 11 | 64 位 x64 | [下载 EXE 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-win-x64.exe) |
+| macOS | Apple Silicon（M 系列） | [下载 ZIP 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-arm64.zip) |
+| macOS | Intel | [下载 DMG 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-x64.dmg) |
+| Linux | x86_64 | [下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-linux-x86_64.AppImage) |
+
+- **Windows**：下载 EXE 后按安装向导完成安装。
+- **Apple Silicon**：下载 ZIP，解压后把应用放入「应用程序」。
+- **Intel Mac**：下载 DMG，将应用拖入「应用程序」。
+- **Linux**：下载 AppImage，为文件添加执行权限后运行。
+- **完整性校验**：Release 页面提供 `SHA256SUMS.txt`，可核对安装包是否完整。
+- **Android**：v3.1.29 暂不提供安卓安装包。
+
+> **升级前请先导出备份。** 更换电脑时，可通过备份恢复家谱数据库与照片等资料。
+
+## 这款家谱软件适合谁？
+
+- **正在修谱的个人与家族**：整理零散资料，统一成员姓名、辈分、生卒、婚姻和世系关系。
+- **希望记录长辈生平的家庭**：把口述经历、老照片、人生履历和家族故事集中保存。
+- **研究家族迁徙与分支的后人**：查看成员从哪里来、迁往哪里，以及各房分支如何发展。
+- **需要打印族谱或家谱书的用户**：导出树形图、世系表与 A4 打印版，用于家庭保存或装订成册。
+- **关注家族健康史的家属**：整理遗传疾病、血型和重大疾病记录，为家庭沟通与就医准备参考资料。
+- **希望使用 AI 辅助整理与分析的家族成员**：生成八字、起名、健康分析等报告，减少重复整理工作。
+
+## 核心功能
+
+### 1. 多代族谱树与谱式视图
+
+族谱树会把家庭成员之间的父母、子女、配偶关系连接起来，并标注世代、辈分、生卒年月等信息。
+
+- 支持树形图、宝塔式、欧式图、漏斗图、蝴蝶图、扇形图、苏式图、蝶记式、表格式等多种谱式。
+- 可拖动、缩放、重置和适配画布，查看大型家族的不同分支。
+- 支持多配偶家庭，并按配偶关系组织子女。
+- 可调整性别成员、已故成员、配偶来源等显示选项。
+- 可搜索并选择起始成员，集中查看该成员的后代与配偶。
+- 分支画布可单独导出，适合制作某一房或某一支的族谱图。
+
+适合：需要快速看懂家族关系、制作族谱展示图，或按分支整理资料的用户。
+
+### 2. 成员档案与人生履历
+
+成员档案不仅记录姓名，还可以保存人物的完整人生资料。
+
+- 记录姓名、字、号、性别、辈分、世代、生卒日期、年龄、籍贯和现居地。
+- 保存人物简介、生平事迹、婚姻状况与家庭成员关系。
+- 按时间记录职业、迁居、重要事件等人生履历。
+- 上传头像、老照片、音频、视频和文档，建立多媒体档案。
+- 支持头像裁剪、照片查看与媒体批量上传。
+- 可按姓名、字、号、辈分、性别、状态、婚姻等条件筛选成员。
+
+适合：把长辈口述经历、旧族谱、老照片和零散笔记整理成可长期保存的档案。
+
+### 3. 世系表与家谱打印
+
+世系表用表格方式呈现世代传承，适合核对资料、打印和张贴保存。
+
+- 集中查看成员世代、父母、配偶、子女和生平信息。
+- 可按需要调整世系表列，隐藏暂时不需要的字段。
+- 支持横向滚动查看较宽表格，手机上也能完整浏览。
+- 可导出 PDF 或图片，便于打印、分享和装订。
+- 家族故事支持 A4 打印版，按当前章节顺序输出。
+
+适合：需要校对世系、制作正式家谱表，或把电子资料转为纸质家谱的用户。
+
+### 4. 家族迁徙地图
+
+迁徙地图把成员的履历地点连接成路线，帮助您理解家族在不同年代的迁移过程。
+
+- 根据成员履历自动整理地点与迁徙路线。
+- 支持成员搜索、地点搜索、世代筛选和路线详情。
+- 可按年代拖动时间轴，查看对应时期的人物与路线。
+- 支持自动播放年代变化，以及播放单个成员的迁徙故事。
+- 无法自动识别的地点可手动补充和修正。
+- 支持地图定位、缩放、查看全部路线和明暗底图。
+- 地图叠加层可选择 `1.5x` 性能优先或 `2x` 高清画质。
+
+适合：研究祖籍、迁居路线、支系分布，或希望用地图讲述家族迁移史的用户。
+
+### 5. 家族故事与纪念日
+
+族谱记录关系，故事保存记忆。家族故事可以把重要人物、事件与照片组织成连续章节。
+
+- 支持多章节、文字内容和多媒体附件。
+- 可按故事时间正序、倒序或自定义顺序排列。
+- 没有时间或时间无效的章节会自动放在最后。
+- 宽屏提供年份时间轴，可点击或拖动跳转章节。
+- 阅读时高亮当前章节，支持键盘快捷操作。
+- 纪念日支持农历与公历显示，记录生日、忌日、结婚纪念日等重要日期。
+- 提醒中心帮助您在重要日期及时查看家族纪念事项。
+
+适合：希望把族谱从“关系表”变成可阅读、可传承家族读物的用户。
+
+### 6. 亲属关系与称呼计算
+
+输入两位家族成员，即可查看他们之间的亲属关系与称呼。
+
+- 计算父母、子女、兄弟姐妹、祖孙、叔伯、姑舅、表亲等关系。
+- 支持传统亲属称谓与复杂家庭关系。
+- 适合春节拜年、家族聚会、修谱核对和日常称呼查询。
+
+例如：不确定“堂叔伯”“表舅”“姑表兄”等称呼时，可以直接在软件中查询。
+
+## AI 辅助功能
+
+### AI 八字命理分析
+
+- 根据出生日期生成八字四柱命盘。
+- 展示四柱基础、五行强度和当前大运。
+- 提供十神、用神、忌神等命理信息。
+- 支持命盘仪表盘与报告导出。
+
+### AI 智能起名
+
+- 根据八字五行提供起名参考。
+- 可设置辈分用字，保持家族命名传统。
+- 提供名字寓意、音律和字形搭配建议。
+
+### AI 遗传健康与血型分析
+
+- 根据家族成员的疾病记录整理健康信息。
+- 提供遗传模式与风险分析参考。
+- 支持 ABO 血型与 Rh 血型推断。
+- 可查看家族健康地图与分析报告。
+
+> AI 分析与传统命理内容仅供文化研究、家庭整理和娱乐参考，不构成医疗诊断、治疗建议或命运保证。涉及健康问题时，请咨询专业医疗机构。
+
+### AI 问答与报告
+
+- 通过 AI 问答辅助查询和整理家族资料。
+- 将分析结果保存为报告，便于后续查看。
+- 支持多种报告风格与 HTML 导出。
+
+## 数据备份与隐私
+
+家谱资料往往需要保存很多年，因此备份和迁移同样重要。
+
+- 支持本地数据导出与备份恢复。
+- 支持 GitHub 仓库和 WebDAV 网盘云端备份。
+- 可将数据库与多媒体文件一起打包保存。
+- 支持每日或每周自动备份。
+- 换电脑后可使用管理员密码恢复资料。
+- 备份凭据加密保存，不向普通界面返回 Token 或密码明文。
+- 管理员密码与操作保护可降低误删除和误修改风险。
+
+使用云端备份时，请确认网盘或仓库的隐私设置，并妥善保管管理员密码。
+
+## 常见问题
+
+### 这是在线家谱网站吗？
+
+不是。Family Tree Design 是桌面家谱管理软件，安装后可在 Windows、macOS 或 Linux 电脑上使用。云端备份是可选功能，不开启也可以正常管理家谱。
+
+### 没有编程基础，可以自己修谱吗？
+
+可以。先添加家族成员，再补充父母、配偶和子女关系，即可生成族谱树。人物生平、照片和故事可以在后续逐步补充。
+
+### 老族谱和纸质资料如何录入？
+
+可以先整理成员姓名、世代、生卒和亲属关系，再逐步补充履历、籍贯、照片与文字资料。成员档案支持筛选和批量管理，适合边核对边录入。
+
+### 软件能打印家谱吗？
+
+可以。族谱画布、世系表和家族故事支持导出 PDF 或图片，可用于打印、分享或装订。家族故事 A4 打印版会遵循当前排序。
+
+### 更换电脑后，家谱资料还在吗？
+
+可以通过本地备份或 GitHub / WebDAV 云端备份恢复数据库与多媒体文件。建议在升级和换机前先完成备份。
+
+### macOS 应该下载哪个版本？
+
+M 系列芯片选择 Apple Silicon ZIP；Intel 芯片选择 DMG。下载前可在「关于本机」中查看处理器信息。
+
+### 有安卓版本吗？
+
+v3.1.29 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon macOS、Intel macOS 和 Linux 版本。
+
+## v3.1.29 更新摘要
+
+- 家族故事新增时间排序、自定义排序、可拖动时间轴和 A4 顺序同步。
+- 自由视图新增家族总览、家族时间轴、世代画廊等预设模板。
+- 新增家族迁徙地图、履历地点、年代播放与迁徙故事播放。
+- 新增 GitHub / WebDAV 云端备份与一键恢复。
+- 新增本机 MCP 服务，可连接支持该协议的外部 AI 工具。
+- 树形图支持选择起始成员，并按分支查看和导出。
+- 修复子女分支绘制、英文文案、激活、购买回跳和更新检查问题。
+
+完整更新内容请查看 [v3.1.29 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.1.29)。
+
+## 更早版本
+
+### v3.0.15
+
+- 配偶关系支持序位标记，族谱视图按序位展示。
+- 子女出生排行支持统一维护和调整顺序。
+- 头像支持裁剪与查看。
+- 照片、音频、视频和文档支持批量上传。
+- 修复农历闰月显示重复等问题。
+- 增加 macOS、Linux 安装包、家族故事、A4 PDF 导出与品牌视觉更新。
+
+### v2.1.2
+
+- 新增 AI 遗传病风险分析。
+- 新增 AI 血型推断。
+- 新增 AI 智能起名。
+- 新增纪念日日历与提醒。
+- 新增亲戚关系计算器。
+
+## 关于作者
+
+**工具人张伟**
+
+- 官方网站：[www.gongjurenzhangwei.com/zupu/](https://www.gongjurenzhangwei.com/zupu/)
+- B 站：[@工具人张伟](https://space.bilibili.com/315615481)
+- 软件官网：[familytree.design](https://familytree.design/zh/)
 
 ---
 
-## 📥 下载安装
-
-### 全平台安装包
-
-| 版本 | 平台 | 下载 |
-|------|------|------|
-| **v3.1.29** (最新) | 🪟 Windows (x64) | [⬇️ 下载 EXE](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-win-x64.exe) |
-| **v3.1.29** | 🍎 macOS (Apple Silicon) | [⬇️ 下载 ZIP](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-arm64.zip) |
-| **v3.1.29** | 🍎 macOS (Intel) | [⬇️ 下载 DMG](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-x64.dmg) |
-| **v3.1.29** | 🐧 Linux (x86_64) | [⬇️ 下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-linux-x86_64.AppImage) |
-
-> 支持 Windows 10 / Windows 11、macOS（按芯片选择 Apple Silicon 或 Intel 版本）与主流 Linux 发行版。下载后按系统常规方式安装即可。完整性校验文件见 Release 页面 Assets 中的 `SHA256SUMS.txt`。
-
-> v3.1.29 暂不提供 Android 安装包。Apple Silicon 用户请下载 ZIP，解压后运行应用。升级前请先在旧版本中导出备份。
-
----
-
-## ✨ 功能特色
-
-### 🌳 可视化家族树
-- 自动生成**多代家族世系图谱**，清晰展示家族血脉传承
-- 支持横向/纵向多种布局，交互式操作（拖拽、缩放、节点高亮）
-- 支持**无限层级展开**，大族谱也能轻松驾驭
-
-### 👤 成员档案管理
-- 记录成员的**姓名、生卒日期、生平事迹、照片**等详细信息
-- 支持**多配偶、过继、收养**等复杂家庭关系
-- 可按**辈分、分支、居住地**等多种方式筛选查看
-
-### 🤖 AI 八字命理测算
-- 输入出生日期自动排盘，生成**八字四柱**命理分析
-- AI 智能解读八字格局、五行喜忌、大运流年
-- 结合**农历转换**（集成 lunar-javascript），精准推算
-
-### 🧬 AI 遗传病风险分析
-- 基于家族病史数据，AI 智能分析**遗传病风险**
-- 支持遗传模式推断（常染色体显性/隐性、X连锁等）
-- 为家族健康管理提供科学参考
-
-### 🩸 AI 血型推断
-- 根据父母血型，智能推断**后代可能血型及概率**
-- 支持 ABO 血型系统 + Rh 血型系统
-- 逆向推断：根据子女血型反推父母血型组合
-
-### 📛 AI 智能起名
-- 结合**八字五行**，AI 生成寓意美好的名字建议
-- 支持**辈分用字**设定，符合族谱传统
-- 提供名字寓意解释、音律分析、字形搭配评估
-
-### 📅 纪念日日历与提醒
-- 自动生成家族重要纪念日（生日、忌日、结婚纪念日等）
-- 支持**农历/公历**双历显示
-- 纪念日提醒功能，不再错过重要日子
-
-### 🔢 亲威关系计算器
-- 快速计算任意两位家族成员之间的**亲威关系**
-- 自动生成关系称呼（如：堂叔伯、表舅、姑表兄等）
-- 支持**传统九族五服**关系计算
-
-### 🔒 数据安全与备份
-- **数据本地存储**（基于 SQLite），无需联网，隐私无忧
-- 支持**数据导入/导出/备份**，迁移方便
-- 支持 **GitHub / WebDAV 云端备份**、每日或每周自动备份，以及数据库与多媒体文件一键恢复
-- 管理员密码保护，防止误操作
-
-### 🗺️ 家族迁徙地图
-- 根据成员履历自动生成迁徙地点与路线，支持搜索、世代筛选、定位和手动补点
-- 支持年代时间轴、自动播放与成员迁徙故事播放
-- 叠加层支持 `1.5x` 性能优先和 `2x` 高清画质
-
-### 📖 家族故事
-- 支持时间正序、时间倒序和自定义排序，A4 打印版跟随当前顺序
-- 宽屏提供可拖动年份时间轴，滚动时吸顶并高亮当前章节
-
-### 🎨 现代化界面
-- 精致 UI 设计，支持**亮色/暗色**主题切换
-- 中文字体优化，完美显示繁简体中文
-- 操作流畅，响应迅速
-
----
-
-## 🖥️ 关于软件
-
-### 作者
-
-**工具人张伟**  
-- B站: [@工具人张伟](https://space.bilibili.com/315615481)  
-- 官网: [www.gongjurenzhangwei.com/zupu/](https://www.gongjurenzhangwei.com/zupu/)
-
----
-
-## 📝 版本历史
-
-### v3.1.29 (2026-11-29)
-
-**家族故事与自由视图**
-- 家族故事支持时间正序、时间倒序、自定义排序，偏好保存在本机，A4 打印版跟随当前排序
-- 新增可点击、可拖动的年份时间轴，支持滚动吸顶、当前章节高亮和键盘操作
-- 自由视图新增「家族总览」「家族时间轴」「世代画廊」预设，并支持「家族星图」「家族星云」布局
-- 成员卡片移除原生链接角标，改为选中后通过「查看成员」打开档案
-- 修复合并展示模式下子女分支锚点，改为父系优先、父亲未知时回退母系
-
-**族谱与迁徙地图**
-- 树形图可搜索选择起始人物，仅展示其后代与配偶，页面参数与画布导出跟随所选分支
-- 重构树视图容器，多种谱式适配自由布局与缩放
-- 新增家族迁徙地图、成员履历地点字段和旧数据库自动迁移
-- 支持成员与地点搜索、世代筛选、路线详情、定位、手动补点、年代播放和迁徙故事播放
-- 迁徙地图增加 `1.5x / 2x` 画质设置，并通过分层绘制、路线合并和缓存优化性能
-
-**备份与 MCP**
-- 新增 GitHub / WebDAV 云端备份，支持数据库与多媒体文件打包恢复、每日或每周自动备份
-- 备份凭据加密后仅保存在主进程，未激活授权时禁止上传
-- 新增本机 MCP 服务，支持 stdio / HTTP、40 个工具、令牌轮换、写入开关和敏感信息脱敏
-
-**多语言与授权**
-- 遗传健康报告、八字、周易、家族健康地图、CSV 导出等补齐英文适配
-- 修复英文界面部分世代标签和分析内容仍显示中文的问题
-- 支付成功页支持直接展示与下载卡密，并增加逐单签名回跳校验
-- 授权平台支持更新版本管理，客户端按平台、架构和格式选择更新包
-- 修复后台设置误清空、激活席位未释放、账号 ID 混用及登录跳转安全问题
-
-**移动端与稳定性**
-- 版本包含 Android 移动端代码及触摸、安全区、激活、排版等适配，但本次不提供 APK
-- 修复 Apple Silicon 签名失效导致的启动崩溃，macOS 交付包增加签名校验
-- 修复更新检查版本同步、Linux AppImage 过滤和发布收尾任务问题
-- 发布前完成单元测试、类型检查、升级与安全检查、生产构建和启动冒烟测试
-
-完整说明见 [v3.1.29 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.1.29)。
-
-### v3.0.15 (2026-10)
-- 💍 **婚配序位**：配偶关系支持序位标记（原配 / 继配 / 三配…），亲属关系面板与族谱视图均按序位展示
-- 👶 **子女出生排行**：排行标签统一维护，兄弟姐妹顺序一键上移 / 下移，族谱视图按排行展示
-- 🖼️ **头像裁剪与查看**：上传头像支持自由裁剪，成员卡片 / 详情页可点击查看大图
-- 📸 **媒体批量上传**：照片 / 音频 / 视频 / 文档支持一次多选、批量上传
-- 🌙 修复农历闰月显示重复「闰」字的问题；🌐 修复世系表列设置 / 导出界面在部分语言下显示原始键名的问题
-- 🍎🐧 自 v3.0 起新增 macOS / Linux 安装包、家族故事、A4 PDF 导出与全新品牌视觉
-### v2.1.2 (2026-05)
-- 🆕 AI 遗传病风险分析
-- 🆕 AI 血型推断
-- 🆕 AI 智能起名
-- 🆕 纪念日日历与提醒
-- 🆕 亲威关系计算器
-- 🔧 界面优化与 Bug 修复
-
-### v2.1.0 (2026-04)
-- 🆕 AI 八字命理测算
-- 🆕 数据导入导出备份
-- 🔧 性能优化
-
-### v2.0.0 (2026-03)
-- 🆕 全新 UI 设计
-- 🆕 重构世系图谱
-- 🆕 支持多格式导出
-
----
-
-## 🤝 反馈与支持
-
-- 提交 [Issue](https://github.com/gongjurenzhangwei/family-tree-ai-app/issues) 反馈问题或建议
-- 访问 [官网](https://www.gongjurenzhangwei.com/zupu/) 了解更多信息
-
----
-
-<div align="center">
-  <b>传承家族记忆 · 连接血脉亲情</b>
-  <br>
-  <sub>用科技守护家族历史，让每一代人的故事都被铭记</sub>
-  <br><br>
-  <a href="https://www.gongjurenzhangwei.com/zupu/">🌐 官方网站</a> &nbsp;|&nbsp; <a href="https://github.com/gongjurenzhangwei/family-tree-ai-app/releases">📥 下载软件</a>
-</div>
+**传承家族记忆，连接血脉亲情。**  
+下载 Family Tree Design，开始整理您的家族档案：[获取最新版本](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/latest)
