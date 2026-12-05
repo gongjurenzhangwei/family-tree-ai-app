@@ -27,21 +27,21 @@
 
 ## 下载与安装
 
-### 最新版本：v3.1.29
+### 最新版本：v3.2.4
 
 | 操作系统 | 处理器 / 架构 | 安装包 |
 |:---|:---|:---|
-| Windows 10 / Windows 11 | 64 位 x64 | [下载 EXE 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-win-x64.exe) |
-| macOS | Apple Silicon（M 系列） | [下载 ZIP 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-arm64.zip) |
-| macOS | Intel | [下载 DMG 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-mac-x64.dmg) |
-| Linux | x86_64 | [下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.1.29/family-tree-design-3.1.29-linux-x86_64.AppImage) |
+| Windows 10 / Windows 11 | 64 位 x64 | [下载 EXE 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-win-x64.exe) |
+| macOS | Apple Silicon（M 系列） | [下载 ZIP 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-mac-arm64.zip) |
+| macOS | Intel | [下载 DMG 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-mac-x64.dmg) |
+| Linux | x86_64 | [下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-linux-x86_64.AppImage) |
 
 - **Windows**：下载 EXE 后按安装向导完成安装。
 - **Apple Silicon**：下载 ZIP，解压后把应用放入「应用程序」。
 - **Intel Mac**：下载 DMG，将应用拖入「应用程序」。
 - **Linux**：下载 AppImage，为文件添加执行权限后运行。
 - **完整性校验**：Release 页面提供 `SHA256SUMS.txt`，可核对安装包是否完整。
-- **Android**：v3.1.29 暂不提供安卓安装包。
+- **Android**：v3.2.4 暂不提供安卓安装包。
 
 > **升级前请先导出备份。** 更换电脑时，可通过备份恢复家谱数据库与照片等资料。
 
@@ -60,7 +60,9 @@
 
 族谱树会把家庭成员之间的父母、子女、配偶关系连接起来，并标注世代、辈分、生卒年月等信息。
 
-- 支持树形图、宝塔式、欧式图、漏斗图、蝴蝶图、扇形图、苏式图、蝶记式、表格式等多种谱式。
+- 支持树形图、宝塔式、欧式图、沙漏图、蝴蝶图、扇形图、苏式图、牒记式、谱书式、表格式，以及族脉年轮、世代生命线、支派流域、祠宇式、印谱式、字辈诗卷等整族谱式，共 17 种视图。
+- 视图按需加载：只载入当前谱式，切换时即时加载，首屏更轻快。
+- 树形图支持「卡片靠左」：父卡片与子女卡片沿同一条左边线对齐，整棵树从视图左侧开始排列。
 - 可拖动、缩放、重置和适配画布，查看大型家族的不同分支。
 - 支持多配偶家庭，并按配偶关系组织子女。
 - 可调整性别成员、已故成员、配偶来源等显示选项。
@@ -90,6 +92,7 @@
 - 可按需要调整世系表列，隐藏暂时不需要的字段。
 - 支持横向滚动查看较宽表格，手机上也能完整浏览。
 - 可导出 PDF 或图片，便于打印、分享和装订。
+- A4 印刷版族谱提供十款中式封面可选（五列大图预览），标题按族名长度自动适配。
 - 家族故事支持 A4 打印版，按当前章节顺序输出。
 
 适合：需要校对世系、制作正式家谱表，或把电子资料转为纸质家谱的用户。
@@ -102,6 +105,8 @@
 - 支持成员搜索、地点搜索、世代筛选和路线详情。
 - 可按年代拖动时间轴，查看对应时期的人物与路线。
 - 支持自动播放年代变化，以及播放单个成员的迁徙故事。
+- 年代播放时镜头会跟随新出现的地点与正在生长的射线笔尖，播放结束自动拉远到全貌。
+- 地图与侧栏字号整体放大，图上的地名、人物标签更清晰。
 - 无法自动识别的地点可手动补充和修正。
 - 支持地图定位、缩放、查看全部路线和明暗底图。
 - 地图叠加层可选择 `1.5x` 性能优先或 `2x` 高清画质。
@@ -204,7 +209,20 @@ M 系列芯片选择 Apple Silicon ZIP；Intel 芯片选择 DMG。下载前可�
 
 ### 有安卓版本吗？
 
-v3.1.29 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon macOS、Intel macOS 和 Linux 版本。
+v3.2.4 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon macOS、Intel macOS 和 Linux 版本。
+
+## v3.2.4 更新摘要
+
+- 族谱视图升级到 17 种谱式：新增谱书式，以及族脉年轮、世代生命线、支派流域、祠宇式、印谱式、字辈诗卷等整族谱式。
+- A4 印刷版族谱重做十款中式封面：统一版式、纹样改矢量，标题按族名长度自动适配；封面选择改为五列大图预览。
+- 树形图新增「卡片靠左」：父卡片与子女卡片左对齐，整棵树从视图左侧开始排列。
+- 迁徙地图年代播放：镜头跟随新出现的地点与正在生长的射线笔尖，播放结束自动拉远到全貌。
+- 迁徙舆图字号整体放大，地图上的人物标签与地名更清晰。
+- 导出修复：含本地头像的族谱可正常导出 PNG / SVG / PDF / HTML；超大族谱导出 PDF 不再失败；HTML 导出内联头像，离线打开不缺图。
+- 性能优化：族谱视图按需加载；表格式与牒记式在大族谱下渐进渲染；树形图对视口外的节点做裁剪。
+- 修复 Windows / macOS / Linux 排序规则不一致导致的族谱顺序漂移问题。
+
+完整更新内容请查看 [v3.2.4 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.2.4)。
 
 ## v3.1.29 更新摘要
 
