@@ -15,15 +15,38 @@
 
 ## 产品截图
 
-| 多代族谱树 | AI 八字命盘分析 |
+| 可视化家族树 | AI 八字命盘分析 |
 |:---:|:---:|
-| ![多代族谱树：展示父子、夫妻、世代与人物生卒信息](images/screenshot-bazi.jpg) | ![AI 八字命盘分析：四柱基础、五行强度与当前大运](images/screenshot-family-tree.jpg) |
+| ![多代族谱树：展示父子、夫妻、世代与人物生卒信息](images/screenshot-family-tree.jpg) | ![AI 八字命盘分析：四柱基础、五行强度与当前大运](images/screenshot-bazi.jpg) |
 | **可视化家族树** | **AI 八字命理测算** |
 
 | 成员档案与生平资料 | 成员详情、亲属关系与人生履历 |
 |:---:|:---:|
 | ![成员档案：展示成员姓名、辈分、生卒、籍贯、婚姻与简介](images/screenshot-genetic.jpg) | ![成员详情：展示配偶、后代、人生履历与多媒体记录](images/screenshot-naming.jpg) |
 | **成员档案管理** | **人物生平与亲属关系** |
+
+## 首页软件截图
+
+以下截图来自 [Family Tree Design 首页](https://familytree.design/zh/)。
+
+| 家族时间轴自由视图 | 家族迁徙地图 | 家族故事 |
+|:---:|:---:|:---:|
+| ![家族时间轴自由视图：按年代排列成员卡片](images/zh-free-view.webp) | ![家族迁徙地图：展示迁徙路线、地点与年代时间轴](images/zh-migration-map.webp) | ![家族故事：按年份展示家族故事章节](images/zh-family-stories.webp) |
+
+### 首页轮播图集
+
+| 图集一 | 图集二 | 图集三 |
+|:---:|:---:|:---:|
+| ![首页软件截图 1–4](images/homepage-carousel-1.webp) | ![首页软件截图 5–8](images/homepage-carousel-2.webp) | ![首页软件截图 9–12](images/homepage-carousel-3.webp) |
+
+## 产品视频
+
+两分半钟了解整个产品：家族树、多种谱式、成员档案、家族故事、迁徙地图与 AI 问答。
+
+[![观看中文产品视频](https://familytree.design/video/familytree-feature-film-zh-poster.webp)](https://familytree.design/video/familytree-feature-film-zh.mp4)
+
+- [中文产品视频（MP4）](https://familytree.design/video/familytree-feature-film-zh.mp4)
+- [English product video (MP4)](https://familytree.design/video/familytree-feature-film-en.mp4)
 
 ## 下载与安装
 
