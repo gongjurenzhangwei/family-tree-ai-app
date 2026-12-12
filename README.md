@@ -228,8 +228,6 @@ v3.2.5 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon mac
 - 性能优化：族谱视图按需加载；表格式与牒记式在大族谱下渐进渲染；树形图对视口外的节点做裁剪。
 - 修复 Windows / macOS / Linux 排序规则不一致导致的族谱顺序漂移问题。
 
-完整更新内容请查看 [v3.2.4 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.2.4)。
-
 ## v3.1.29 更新摘要
 
 - 家族故事新增时间排序、自定义排序、可拖动时间轴和 A4 顺序同步。
@@ -239,8 +237,6 @@ v3.2.5 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon mac
 - 完善 AI 问答、分析报告与家族资料整理能力。
 - 树形图支持选择起始成员，并按分支查看和导出。
 - 修复子女分支绘制、英文文案、激活、购买回跳和更新检查问题。
-
-完整更新内容请查看 [v3.1.29 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.1.29)。
 
 ## 更早版本
 
