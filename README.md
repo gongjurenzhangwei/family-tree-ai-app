@@ -27,21 +27,21 @@
 
 ## 下载与安装
 
-### 最新版本：v3.2.4
+### 最新版本：v3.2.5
 
 | 操作系统 | 处理器 / 架构 | 安装包 |
 |:---|:---|:---|
-| Windows 10 / Windows 11 | 64 位 x64 | [下载 EXE 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-win-x64.exe) |
-| macOS | Apple Silicon（M 系列） | [下载 ZIP 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-mac-arm64.zip) |
-| macOS | Intel | [下载 DMG 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-mac-x64.dmg) |
-| Linux | x86_64 | [下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.4/family-tree-design-3.2.4-linux-x86_64.AppImage) |
+| Windows 10 / Windows 11 | 64 位 x64 | [下载 EXE 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.5/family-tree-design-3.2.5-win-x64.exe) |
+| macOS | Apple Silicon（M 系列） | [下载 ZIP 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.5/family-tree-design-3.2.5-mac-arm64.zip) |
+| macOS | Intel | [下载 DMG 安装包](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.5/family-tree-design-3.2.5-mac-x64.dmg) |
+| Linux | x86_64 | [下载 AppImage](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/download/v3.2.5/family-tree-design-3.2.5-linux-x86_64.AppImage) |
 
 - **Windows**：下载 EXE 后按安装向导完成安装。
 - **Apple Silicon**：下载 ZIP，解压后把应用放入「应用程序」。
 - **Intel Mac**：下载 DMG，将应用拖入「应用程序」。
 - **Linux**：下载 AppImage，为文件添加执行权限后运行。
 - **完整性校验**：Release 页面提供 `SHA256SUMS.txt`，可核对安装包是否完整。
-- **Android**：v3.2.4 暂不提供安卓安装包。
+- **Android**：v3.2.5 暂不提供安卓安装包。
 
 > **升级前请先导出备份。** 更换电脑时，可通过备份恢复家谱数据库与照片等资料。
 
@@ -209,7 +209,13 @@ M 系列芯片选择 Apple Silicon ZIP；Intel 芯片选择 DMG。下载前可�
 
 ### 有安卓版本吗？
 
-v3.2.4 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon macOS、Intel macOS 和 Linux 版本。
+v3.2.5 暂不提供 Android 安装包。当前提供 Windows、Apple Silicon macOS、Intel macOS 和 Linux 版本。
+
+## v3.2.5 更新摘要
+
+- 优化，处理了一些已知问题。
+
+完整更新内容请查看 [v3.2.5 Release](https://github.com/gongjurenzhangwei/family-tree-ai-app/releases/tag/v3.2.5)。
 
 ## v3.2.4 更新摘要
 
